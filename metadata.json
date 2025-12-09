@@ -1,0 +1,7 @@
+{
+  "name": "Outline VPN Myanmar",
+  "description": "Premium VPN Service with Auto-Activation",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
